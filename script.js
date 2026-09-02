@@ -26,6 +26,8 @@ const QrGenerator = ()=>{
 
     qrimg.onload = () =>{
         qrimg.classList.add('show')
+        alert("QR Code generated successfully!");
+
     };
 
 }
